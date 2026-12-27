@@ -8,7 +8,7 @@ Developed using React.js as part of the **OrganiMind Web Developer Internship Pr
 
 ## Live Demo
 
-- **Live Website:** [Add Your Deployed Website URL](#)
+- **Live Website:** [Deployed link](https://viziswap.vercel.app/)
 - **GitHub Repository:** [ViziSwap](https://github.com/jay-prajapati4041/Viziswap)
 - **Google Play Store:** [Download ViziSwap](https://play.google.com/store/apps/details?id=com.viziswap.app)
 
